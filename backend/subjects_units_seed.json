@@ -1,0 +1,329 @@
+{
+  "syllabus_version": 2027,
+  "organizing_institute": "IIT Madras",
+  "subjects": [
+    {
+      "key": "engg_maths",
+      "name": "Engineering Mathematics & Discrete Maths",
+      "order_index": 1,
+      "weightage_percent": null,
+      "units": [
+        {
+          "order_index": 1,
+          "title": "Discrete Mathematics",
+          "concept_notes": "Propositional and first order logic. Sets, relations, functions, partial orders and lattices. Monoids, Groups"
+        },
+        {
+          "order_index": 2,
+          "title": "Graphs",
+          "concept_notes": "connectivity, matching, colouring"
+        },
+        {
+          "order_index": 3,
+          "title": "Combinatorics",
+          "concept_notes": "counting, recurrence relations, generating functions"
+        },
+        {
+          "order_index": 4,
+          "title": "Linear Algebra",
+          "concept_notes": "Matrices, determinants, system of linear equations, eigenvalues and eigenvectors, LU decomposition"
+        },
+        {
+          "order_index": 5,
+          "title": "Calculus",
+          "concept_notes": "Limits, continuity and differentiability, Maxima and minima, Mean value theorem, Integration"
+        },
+        {
+          "order_index": 6,
+          "title": "Probability and Statistics",
+          "concept_notes": "Random variables, Uniform, normal, exponential, Poisson and binomial distributions. Mean, median, mode and standard deviation. Conditional probability and Bayes theorem"
+        }
+      ]
+    },
+    {
+      "key": "digital_logic",
+      "name": "Digital Logic",
+      "order_index": 2,
+      "weightage_percent": null,
+      "units": [
+        {
+          "order_index": 1,
+          "title": "Boolean algebra",
+          "concept_notes": "Boolean algebra"
+        },
+        {
+          "order_index": 2,
+          "title": "Combinational and sequential circuits",
+          "concept_notes": "Combinational and sequential circuits"
+        },
+        {
+          "order_index": 3,
+          "title": "Minimization",
+          "concept_notes": "Minimization"
+        },
+        {
+          "order_index": 4,
+          "title": "Number representations and computer arithmetic (fixed and floating point)",
+          "concept_notes": "Number representations and computer arithmetic (fixed and floating point)"
+        }
+      ]
+    },
+    {
+      "key": "prog_ds",
+      "name": "Programming & Data Structures",
+      "order_index": 3,
+      "weightage_percent": null,
+      "units": [
+        {
+          "order_index": 1,
+          "title": "Programming in C",
+          "concept_notes": "Programming in C"
+        },
+        {
+          "order_index": 2,
+          "title": "Recursion",
+          "concept_notes": "Recursion"
+        },
+        {
+          "order_index": 3,
+          "title": "Arrays",
+          "concept_notes": "Arrays, stacks, queues, linked lists, trees, binary search trees, binary heaps, graphs"
+        }
+      ]
+    },
+    {
+      "key": "algorithms",
+      "name": "Algorithms",
+      "order_index": 4,
+      "weightage_percent": null,
+      "units": [
+        {
+          "order_index": 1,
+          "title": "Searching",
+          "concept_notes": "Searching, sorting, hashing"
+        },
+        {
+          "order_index": 2,
+          "title": "Asymptotic worst case time and space complexity",
+          "concept_notes": "Asymptotic worst case time and space complexity"
+        },
+        {
+          "order_index": 3,
+          "title": "Algorithm design techniques",
+          "concept_notes": "greedy, dynamic programming and divide\u2010and\u2010conquer. Graph traversals, minimum spanning trees, shortest paths"
+        }
+      ]
+    },
+    {
+      "key": "toc",
+      "name": "Theory of Computation",
+      "order_index": 5,
+      "weightage_percent": null,
+      "units": [
+        {
+          "order_index": 1,
+          "title": "Regular expressions and finite automata",
+          "concept_notes": "Regular expressions and finite automata"
+        },
+        {
+          "order_index": 2,
+          "title": "Context-free grammars and push-down automata",
+          "concept_notes": "Context-free grammars and push-down automata"
+        },
+        {
+          "order_index": 3,
+          "title": "Regular and context-free languages",
+          "concept_notes": "Regular and context-free languages, pumping lemma"
+        },
+        {
+          "order_index": 4,
+          "title": "Turing machines and undecidability",
+          "concept_notes": "Turing machines and undecidability"
+        }
+      ]
+    },
+    {
+      "key": "compiler",
+      "name": "Compiler Design",
+      "order_index": 6,
+      "weightage_percent": null,
+      "units": [
+        {
+          "order_index": 1,
+          "title": "Lexical analysis",
+          "concept_notes": "Lexical analysis, parsing, syntax-directed translation"
+        },
+        {
+          "order_index": 2,
+          "title": "Runtime environments",
+          "concept_notes": "Runtime environments"
+        },
+        {
+          "order_index": 3,
+          "title": "Intermediate code generation",
+          "concept_notes": "Intermediate code generation"
+        },
+        {
+          "order_index": 4,
+          "title": "Local optimisation",
+          "concept_notes": "Local optimisation"
+        },
+        {
+          "order_index": 5,
+          "title": "Data flow analyses",
+          "concept_notes": "constant propagation, liveness analysis, common sub expression elimination"
+        }
+      ]
+    },
+    {
+      "key": "coa",
+      "name": "Computer Organization & Architecture",
+      "order_index": 7,
+      "weightage_percent": null,
+      "units": [
+        {
+          "order_index": 1,
+          "title": "Machine instructions and addressing modes",
+          "concept_notes": "Machine instructions and addressing modes"
+        },
+        {
+          "order_index": 2,
+          "title": "ALU",
+          "concept_notes": "ALU, data\u2010path and control unit"
+        },
+        {
+          "order_index": 3,
+          "title": "Instruction pipelining",
+          "concept_notes": "Instruction pipelining, pipeline hazards"
+        },
+        {
+          "order_index": 4,
+          "title": "Memory hierarchy",
+          "concept_notes": "cache, main memory and secondary storage; I/O interface (interrupt and DMA mode)"
+        }
+      ]
+    },
+    {
+      "key": "os",
+      "name": "Operating Systems",
+      "order_index": 8,
+      "weightage_percent": null,
+      "units": [
+        {
+          "order_index": 1,
+          "title": "System calls",
+          "concept_notes": "System calls, processes, threads, inter\u2010process communication, concurrency and synchronization"
+        },
+        {
+          "order_index": 2,
+          "title": "Deadlock",
+          "concept_notes": "Deadlock"
+        },
+        {
+          "order_index": 3,
+          "title": "CPU and I/O scheduling",
+          "concept_notes": "CPU and I/O scheduling"
+        },
+        {
+          "order_index": 4,
+          "title": "Memory management and virtual memory",
+          "concept_notes": "Memory management and virtual memory"
+        },
+        {
+          "order_index": 5,
+          "title": "File systems",
+          "concept_notes": "File systems"
+        }
+      ]
+    },
+    {
+      "key": "dbms",
+      "name": "DBMS",
+      "order_index": 9,
+      "weightage_percent": null,
+      "units": [
+        {
+          "order_index": 1,
+          "title": "ER\u2010model",
+          "concept_notes": "ER\u2010model"
+        },
+        {
+          "order_index": 2,
+          "title": "Relational model",
+          "concept_notes": "relational algebra, tuple calculus, SQL. Integrity constraints, normal forms. File organization, indexing (e.g, B and B+ trees). Transactions and concurrency control"
+        }
+      ]
+    },
+    {
+      "key": "cn",
+      "name": "Computer Networks",
+      "order_index": 10,
+      "weightage_percent": null,
+      "units": [
+        {
+          "order_index": 1,
+          "title": "Concept of layering",
+          "concept_notes": "OSI and TCP/IP Protocol Stacks; Basics of packet, circuit and virtual circuit\u0002switching;"
+        },
+        {
+          "order_index": 2,
+          "title": "Data link layer",
+          "concept_notes": "framing, error detection, Medium Access Control, Ethernet bridging;"
+        },
+        {
+          "order_index": 3,
+          "title": "Routing protocols",
+          "concept_notes": "shortest path, flooding, distance vector and link state routing; Fragmentation and IP addressing, IPv4, CIDR notation, Basics of IP support protocols (ARP, DHCP, ICMP), Network Address Translation (NAT);"
+        },
+        {
+          "order_index": 4,
+          "title": "Transport layer",
+          "concept_notes": "flow control and congestion control, UDP, TCP, sockets;"
+        },
+        {
+          "order_index": 5,
+          "title": "Application layer protocols",
+          "concept_notes": "DNS, SMTP, HTTP, FTP, Email"
+        }
+      ]
+    },
+    {
+      "key": "ga",
+      "name": "General Aptitude",
+      "order_index": 11,
+      "weightage_percent": null,
+      "units": [
+        {
+          "order_index": 1,
+          "title": "Verbal Aptitude: Basic English grammar",
+          "concept_notes": "tenses, articles, adjectives, prepositions, conjunctions, verb-noun agreement, and other parts of speech"
+        },
+        {
+          "order_index": 2,
+          "title": "Verbal Aptitude: Basic vocabulary",
+          "concept_notes": "words, idioms, and phrases in context, reading and comprehension, Narrative sequencing"
+        },
+        {
+          "order_index": 3,
+          "title": "Quantitative Aptitude: Data interpretation",
+          "concept_notes": "data graphs (bar graphs, pie charts, and other graphs representing data), 2- and 3-dimensional plots, maps, and tables"
+        },
+        {
+          "order_index": 4,
+          "title": "Quantitative Aptitude: Numerical computation and estimation",
+          "concept_notes": "ratios, percentages, powers, exponents and logarithms, permutations and combinations, and series Mensuration and geometry Elementary statistics and probability"
+        },
+        {
+          "order_index": 5,
+          "title": "Analytical Aptitude: Logic",
+          "concept_notes": "deduction and induction, Analogy, Numerical relations and reasoning"
+        },
+        {
+          "order_index": 6,
+          "title": "Spatial Aptitude: Transformation of shapes",
+          "concept_notes": "translation, rotation, scaling, mirroring, assembling, and grouping paper folding, cutting, and patterns in 2 and 3 dimensions"
+        }
+      ]
+    }
+  ]
+}
